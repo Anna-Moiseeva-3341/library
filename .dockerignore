@@ -1,0 +1,10 @@
+.git
+.gitignore 
+
+pgdata/
+logs/
+
+.env
+
+.idea/
+.vscode/

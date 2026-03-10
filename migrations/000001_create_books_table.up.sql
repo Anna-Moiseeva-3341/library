@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS books (
+    id UUID PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    author VARCHAR(255) NOT NULL,
+    num_pages INTEGER NOT NULL,
+    is_read BOOLEAN NOT NULL,
+    added_at TIMESTAMP NOT NULL,
+    read_at TIMESTAMP
+);
